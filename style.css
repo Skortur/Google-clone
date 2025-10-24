@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(45, 46, 51);
+}
+h1{
+    color: white;
+    font-family: Inter, Courier, monospace;
+    text-align: center;
+    font-size: 150px;
+    text-shadow: 5px 5px 10px black;
+}
+#input1{
+    text-align: center;
+}
+input{
+    background-color: rgb(71, 73, 78);
+    border: 0px;
+    height: 40px;
+    width: 700px;
+    border-radius: 20px;
+}
+#buttons{
+    text-align: center;
+}
+button{
+    margin: 5px;
+    width: 160px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: rgb(75, 73, 81);
+    border: 0px;
+    border-radius: 15px;
+    color: white;
+}
+p{
+    text-align: center;
+    color: white;
+}
